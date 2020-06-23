@@ -1,2 +1,3 @@
 * [[Home]]
 * [[Schematic]]
+* [[Play demo]]
