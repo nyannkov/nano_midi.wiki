@@ -1,2 +1,2 @@
-# How to create your audio driver.
+# How to create your audio driver using the MIDI Message Parser.
 
