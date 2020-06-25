@@ -1,3 +1,4 @@
 * [[Home]]
 * [[Schematic]]
 * [[Videos]]
+* [[Appendix]]
