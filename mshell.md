@@ -2,7 +2,7 @@ mshell is a module to help you create a simple shell.This module is useful if yo
 There are two modes described below in mshell.
 
 # 1. Hex mode
-Communication mode in hexadecimal.This mode is effective when you want to directly talk to an IC such as YMF825 that has SPI communication interface.  
+This mode is effective when you want to directly talk to an IC such as YMF825 that has SPI communication interface.  
 If you send <LF> after sending the hexadecimal string, the receiving device will parse the value.
 If parsing is successful, call the registered callback process.
 Numerical information after conversion is passed to the argument of the callback process.
