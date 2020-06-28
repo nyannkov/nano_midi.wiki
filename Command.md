@@ -1,4 +1,4 @@
-# **koncha**
+## **koncha**
 
 Get current version.
 
