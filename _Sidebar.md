@@ -1,4 +1,5 @@
 * [[Home]]
 * [[Schematic]]
+* [[Command]]
 * [[Videos]]
 * [[Appendix]]
