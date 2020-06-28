@@ -10,9 +10,9 @@ Callback functions can be registered by the following functions:
 ```c
 void mshell_register_hexmode_recv_callback(const pf_mshell_hexmode_recv_callback_t callback); 
 ```
-For example, if you send a 4-byte hexadecimal string "073A" and <LF>, the converted numeric array will be {0x07, 0x3A}(2 Byte).
-Note that the hexadecimal character string part to be sent is a multiple of 2 bytes
-For example, if you send a 3-byte hexadecimal character string "012"+<LF>, a parse error will occur and the callback process will not be executed.
+For example, if you send a 4-byte hexadecimal string "073A" and &lt;LF&gt;, the converted numeric array will be {0x07, 0x3A}(2 Byte).
+Note that the hexadecimal character string part to be sent is a multiple of 2 bytes.
+For example, if you send a 3-byte hexadecimal character string "012" and &lt;LF&gt;, a parse error will occur and the callback process will not be executed.
 
 
 # 2. Command mode
