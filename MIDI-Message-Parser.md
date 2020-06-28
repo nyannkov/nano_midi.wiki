@@ -1,4 +1,4 @@
-# 1. Steps to create your audio driver with a MIDI Message Parser
+# 1. Steps to create your MIDI driver with a MIDI Message Parser
 
 MIDI Message Parser is located as follows:
 > https://github.com/nyannkov/nano_midi/tree/master/src/sound/midi
