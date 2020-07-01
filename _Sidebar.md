@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Schematic]]
+* [[Block diagram]]
 * [[Command]]
 * [[Videos]]
 * [[Appendix]]
