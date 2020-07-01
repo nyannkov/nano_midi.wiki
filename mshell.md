@@ -3,7 +3,7 @@ There are two modes described below in mshell.
 
 # 1. Hex mode
 This mode is effective when you want to directly talk to an IC such as YMF825 that has SPI communication interface.  
-If you send <LF> after sending the hexadecimal string, the receiving device will parse the value.
+If you send &lt;LF&gt; after sending the hexadecimal string, the receiving device will parse the value.
 If parsing is successful, call the registered callback process.
 Numerical information after conversion is passed to the argument of the callback process.
 Callback functions can be registered by the following functions:
@@ -16,7 +16,7 @@ For example, if you send a 3-byte hexadecimal character string "012" and &lt;LF&
 
 
 # 2. Command mode
-Entering a colon (:) at startup or after sending <LF> switches to command mode.
+Entering a colon (:) at startup or after sending &lt;LF&gt; switches to command mode.
 The character string is decomposed with spaces and tabs as delimiters and arranged into an array.
 The array of strings and the number of arrays are passed to the function:
 ```c
