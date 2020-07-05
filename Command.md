@@ -46,7 +46,7 @@ SOUND SOURCE: YMZ294
 Set and get the parameters of the YMZ294 MIDI driver.  
 Please note that the command format differs depending on the registered driver.
 
-### **single_ymz294**
+### **In single_ymz294**
 
 Set and get the parameters of single_ymz294.
 
@@ -147,7 +147,7 @@ ymf825  : Set/Get the playing parameters of YMF825.
 Set and get the parameters of the YMF825 MIDI driver.  
 Please note that the command format differs depending on the registered driver.
 
-### **music_box_ymf825**
+### **In music_box_ymf825**
 
 > ymf825 { prog [ 1-128 ] | perc [ on | off ] }
 
@@ -169,6 +169,6 @@ Program No: 81
 Percussion: on
 ```
 
-### **mode4_ymf825**
+### **In mode4_ymf825**
 
 Command not implemented.
